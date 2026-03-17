@@ -1,0 +1,5 @@
+{
+  "name": "eBay Competitor Analysis",
+  "description": "Analyze eBay search results to extract competitor data including store names, prices, sales volume, and sponsored status.",
+  "requestFramePermissions": []
+}
